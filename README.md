@@ -1,7 +1,6 @@
-# Data & AI 5 Project
-## Machine Learning Lifecycle
+# Machine Learning Lifecycle
 
-### TEAM MEMBERS
+### AUTHORS
 * Deren Ozen
 * Nang Cherry Naw
 * Viktória Dobišová
@@ -44,3 +43,5 @@ We selected the white wine dataset, as its larger sample size provides:
 ### MISSING VALUES
 
 As the wine datasets did not contain any missing values, they were introduced by us in the exploratory data analysis stage. Since the white wine dataset was chosen for the project, the missing values are exclusively introduced for this dataset before preprocessing.
+
+**Note:** All the information about design choices regarding EDA, preprocessing, model selecton, training and evaluation can be found directly in the Jupyter Notebooks.
